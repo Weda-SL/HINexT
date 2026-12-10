@@ -10,7 +10,7 @@ interface Props {
   onExample: (ex: Example) => void;
 }
 
-/** Main menu (☰): new project, open a file, save to a file, or open a built-in example. */
+/** Main menu (☰): new project, open a file, save to a file, open a built-in example, or read the user guide. */
 export function AppMenu({ onNew, onFile, onSave, onShare, onReport, onExample }: Props) {
   const [open, setOpen] = useState(false);
   const [sub, setSub] = useState(false);
@@ -95,6 +95,11 @@ export function AppMenu({ onNew, onFile, onSave, onShare, onReport, onExample }:
             <span className="menu-title">Share link…</span>
             <span className="menu-sub">The project packed into a link; nothing is uploaded</span>
           </button>
+          <div className="menu-sep" role="separator" />
+          <a role="menuitem" className="menu-item" href="./HINexT-User-Guide.pdf" target="_blank" rel="noopener" onClick={() => setOpen(false)}>
+            <span className="menu-title">User guide</span>
+            <span className="menu-sub">How to use HINexT (PDF, opens in a new tab)</span>
+          </a>
         </div>
       )}
     </div>

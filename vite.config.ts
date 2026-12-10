@@ -33,6 +33,8 @@ export default defineConfig({
         globPatterns: ['**/*.{js,css,html,svg,png,ico,ttf,txt,woff2}'],
         maximumFileSizeToCacheInBytes: 4 * 1024 * 1024,
         cleanupOutdatedCaches: true,
+        // Let the user guide PDF load from the server instead of being answered with the app.
+        navigateFallbackDenylist: [/\.pdf$/],
       },
     }),
   ],
