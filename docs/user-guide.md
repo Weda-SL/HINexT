@@ -8,6 +8,8 @@ A printable copy of this guide is in [HINexT-User-Guide.pdf](../public/HINexT-Us
 
 HINexT is a free pinch analysis tool that runs in your web browser. It is a modern successor to HINT. You can use it for teaching and for small industrial studies.
 
+HINexT was inspired by HINT, the free teaching software created by Ángel Martín and Fidel A. Mato at the University of Valladolid, Spain. They described it in their paper [Hint: An educational software for heat exchanger network design with the pinch method](https://doi.org/10.1016/j.ece.2007.08.001) (*Education for Chemical Engineers*, 2008). We are grateful for their work, which taught pinch analysis to many students.
+
 You need only a computer with an up-to-date browser (Chrome, Edge, Firefox or Safari). There is nothing to install and no account to create.
 
 1. Open the HINexT link: **[https://hinext.netlify.app](https://hinext.netlify.app/)**
