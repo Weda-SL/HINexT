@@ -115,6 +115,6 @@ Clearing your browser data deletes the autosaved project. Save a `.pinch` file f
 
 This is a test version. Please keep the following in mind:
 
-- It covers energy, area and cost targeting only. Heat exchanger network design and network evolution (loop breaking) will come in later versions.
+- It covers energy, area and cost targeting, and heat exchanger network design.
 - Utility temperatures, costs and film coefficients in the built-in examples are for illustration only. Their area and cost figures are not published benchmark values. The energy targets are.
 - The split of area between exchangers, heaters and coolers is approximate. It is used only by the "separate" cost model.
