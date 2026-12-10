@@ -91,6 +91,10 @@ The architecture is designed from the start so Stage 2 can be added without rewr
 
 A hosted test version will be published on Netlify once the first working build is ready. The link will appear here.
 
+## User guide
+
+Read the [User Guide](docs/user-guide.md) online, or download the printable [PDF](public/HINexT-User-Guide.pdf). In the app, open it from the ☰ menu.
+
 ## Development
 
 ```bash
